@@ -1,249 +1,325 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfolio | Abdulrhman</title>
-
-    <link rel="icon" href="images/logo_icon.png">
-
-    <link rel="stylesheet" href="style.css">
-
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
-    
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Abdulrhman | Front-End Developer for Landing Pages &amp; Business Websites</title>
+<meta name="description" content="Front-end developer building fast, responsive Arabic and English landing pages and business websites with HTML, CSS, JavaScript and React.">
+<meta property="og:title" content="Abdulrhman — I build fast landing pages that turn visitors into WhatsApp enquiries">
+<meta property="og:description" content="Responsive Arabic and English websites for clinics, restaurants, training centres and local services.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="images/clinic-plus.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%2322c55e'/%3E%3Ctext x='50' y='68' font-size='56' font-family='Arial' font-weight='bold' fill='%230b1120' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-
-    <div class="bg-lines">
-        <span></span>
-        <span></span>
-        <span></span>
-        <span></span>
-        <span></span>
-        <span></span>
-        <span></span>
-        <span></span>
-        <span></span>
-    </div>
-    <header>
-        <nav class="container">
-            <a href="#" class="logo"><img src="images/logo.png" alt=""></a>
-
-            <div class="links" id="links">
-                <span class="close_menu" onclick="Open_close_Menu()"><i class="fa-solid fa-xmark"></i></span>
-                <span class="icon_menu" onclick="Open_close_Menu()"><i class="fa-solid fa-bars"></i></span>
-                <a href="#" class="logo"><img src="images/logo.png" alt=""></a>
-                <a class="active" href="#home">Home</a>
-                <a href="#about">About</a>
-                <a href="#services">Services</a>
-                <a href="#projects">Projects</a>
-                <a href="#contact">Contact</a>
-            </div>
-
-            <div class="icons">
-                <a href="https://www.facebook.com/abdelrhman.el.meniar?locale=ar_AR" target="_blank"><i class="fa-brands fa-facebook"></i></a>
-                <a href="https://twitter.com/AbdelrhmanElMeniar" target="_blank"><i class="fa-brands fa-x-twitter"></i></a>
-                <a href="https://www.instagram.com/abdelrhman_el_meniar/" target="_blank"><i class="fa-brands fa-instagram"></i></a>
-                <span class="icon_menu" onclick="Open_close_Menu()"><i class="fa-solid fa-bars"></i></span>
-            </div>
-        </nav>
-    </header>
-
-    <div class="hero" id="home">
-        <div class="container">
-            <div class="div_Text">
-                <h4>Hello, i'm</h4>
-                <h1><span>Abdulrhman Sh.</span></h1>
-                <h2>Front-End Developer</h2>
-                <p>Hi, I'm Abdulrhman 👋
-Front-End Developer passionate about building modern, responsive, and interactive web experiences with clean code and creative design.
-                </p>
-                <div class="btns">
-                    <a href="#" class="btn">hire me</a>
-                    <a href="images/CV.docx" class="btn_no_bg" download>Download Resume</a>
-                </div>
-            </div>
-        
-
-            <div class="div_img">
-                <img class="Person" src="images/home.png" alt="">
-                <img class="bg_img" src="images/bg_img_home.png" alt="">
-            </div>
-        </div>
-    </div>
-
-    <section class="about" id="about">
-        <div class="container">
-            <div class="div_Text">
-                <h5>about me</h5>
-
-                <h2><span>I'm Front-End</span></h2>
-                <h4>I Front-End Developer that help people</h4>
-                <p>
-                    <p>
-    I am a Front-End Developer passionate about building
-    responsive, modern, and user-friendly websites.
-    I enjoy turning ideas into interactive web experiences
-    while continuously improving my skills and learning new technologies.
-</p>
-                </p>
-                <ul>
-                    <li><i class="fa-solid fa-check"></i> HTML5</li>
-                    <li><i class="fa-solid fa-check"></i> CSS3</li>
-                    <li><i class="fa-solid fa-check"></i> JavaScript</li>
-                    <li><i class="fa-solid fa-check"></i> React</li>
-                </ul>
-
-                <a href="images/CV.docx" download class="btn">Download CV</a>
-            </div>
-
-            <div class="div_img">
-                <img  src="images/about.png" alt="">
-            </div>
-        </div>
-    </section>
-   <section class="Services" id="services">
-  <div class="container">
-    <div class="top_section">
-      <h2>My <span>Services</span></h2>
-    </div>
-
-    <div class="boxs">
-
-      <div class="box">
-        <i class="fa-solid fa-laptop-code"></i>
-        <h3>Responsive Web Design</h3>
-        <p>
-          I create responsive, modern, and user-friendly websites that work
-          perfectly across desktops, tablets, and mobile devices.
-        </p>
-        <a href="#" class="btn">Read More</a>
-      </div>
-
-      <div class="box">
-        <i class="fa-solid fa-code"></i>
-        <h3>Front-End Development</h3>
-        <p>
-          I build fast and interactive web interfaces using HTML, CSS,
-          JavaScript, Bootstrap, and modern front-end technologies.
-        </p>
-        <a href="#" class="btn">Read More</a>
-      </div>
-
-      <div class="box">
-        <i class="fa-solid fa-palette"></i>
-        <h3>UI Implementation</h3>
-        <p>
-          I convert Figma, Adobe XD, and PSD designs into responsive,
-           pixel-perfect websites using clean, semantic, and reusable HTML, CSS, and JavaScript
-           , websites 
-        </p>
-        <a href="#" class="btn">Read More</a>
-      </div>
-
-    </div>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="Abdulrhman — home">Abdulrhman<span>.</span></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+      <a href="#services">Services</a>
+      <a href="#projects">Projects</a>
+      <a href="#about">About</a>
+      <a href="#process">Process</a>
+      <a href="#packages">Packages</a>
+      <a href="#arabic" lang="ar">بالعربي</a>
+      <a class="btn btn-small" href="https://wa.me/201023604423?text=Hi%20Abdulrhman%2C%20I%27d%20like%20to%20start%20a%20project." target="_blank" rel="noopener">Start your project</a>
+    </nav>
   </div>
-</section>
-    <section class="projects" id="projects">
-        <div class="container">
-            <div class="top_section">
-                <h2> Explore my Popular <span>Projects</span></h2>
-            </div>
+</header>
 
-            <div class="project_box">
-                <img src="images/clinic-plus.png" alt="Clinic Plus booking dashboard screenshot">
-
-                <div class="text">
-                    <h4><span>React Dashboard</span></h4>
-                    <h3><a href="https://abdulrhman-shaban.github.io/clinic-plus-booking-dashboard/" target="_blank">Clinic Plus — Clinic Booking Dashboard</a></h3>
-                    <p>Arabic RTL clinic appointment dashboard with booking management, double-booking prevention, WhatsApp reminders and revenue stats.
-                        <br><strong>React / Vite / JavaScript / CSS</strong></p>
-                    <div class="project_links">
-                        <a href="https://abdulrhman-shaban.github.io/clinic-plus-booking-dashboard/" class="link" target="_blank" aria-label="Live Demo" title="Live Demo"><i class="fa-solid fa-arrow-up"></i></a>
-                        <a href="https://github.com/abdulrhman-shaban/clinic-plus-booking-dashboard" class="link link_github" target="_blank" aria-label="GitHub" title="GitHub"><i class="fa-brands fa-github"></i></a>
-                    </div>
-                </div>
-            </div>
-
-            <div class="project_box project_box_2">
-                <img src="images/project1.jpg" alt="">
-
-                <div class="text">
-                    <h4><span>Product Design</span></h4>
-                    <h3><a href="https://resonant-caramel-accda5.netlify.app" target="_blank">website Quiz Time!</a></h3>
-                    <p>An engaging web-based quiz built with HTML, CSS, and JavaScript,
-                         featuring 5 questions, score tracking, and a user-friendly interface.</p>
-                        <a href="https://resonant-caramel-accda5.netlify.app" class="link"><i class="fa-solid fa-arrow-up"></i></a>  
-                </div>
-            </div>
-              <div class="project_box">
-                <img src="images/project2.jpg" alt="">
-
-                <div class="text">
-                    <h4><span>Product Design</span></h4>
-                    <h3><a href="https://resonant-caramel-accda5.netlify.app" target="_blank">website Color Palette Generator</a></h3>
-                    <p>A tool for generating harmonious color palettes based on user preferences and design principles.</p>
-                    <a href="#" class="link"><i class="fa-solid fa-arrow-up"></i></a>
-                </div>
-            </div>
-
-              <div class="project_box project_box_2">
-                <img src="images/project3.jpg" alt="">
-
-                <div class="text">
-                    <h4><span>Product Design</span></h4>
-                    <h3><a href=" https://abdulrhman-shaban.github.io/Currency-Converter/" target="_blank">💱 Currency Converter</a></h3>
-                    <p>A sleek, lightweight, and responsive web application built with vanilla JavaScript that allows 
-                        users to convert currencies in real-time using live exchange rates.</p>
-                          <a href=" https://abdulrhman-shaban.github.io/Currency-Converter/" class="link"><i class="fa-solid fa-arrow-up"></i></a>
-                </div>
-            </div>
-
-              <div class="project_box">
-                <img src="images/project4.jpg" alt="">
-
-                <div class="text">
-                    <h4><span>Product Design</span></h4>
-                    <h3><a href="https://abdulrhman-shaban.github.io/Recipe-finder/" target="_blank">Recipe Finder App 🧑‍🍳</a></h3>
-                    <p>A clean, interactive web application that allows users to search for recipes from all over the world. It provides detailed instructions, ingredients, 
-                        and video tutorials for a great cooking experience.</p>
-                      <a href="https://abdulrhman-shaban.github.io/Recipe-finder/" class="link"><i class="fa-solid fa-arrow-up"></i></a>
-                </div>
-            </div>
+<main id="main">
+  <!-- Hero -->
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div class="hero-copy reveal">
+        <p class="eyebrow"><img class="hero-avatar" src="images/profile.jpg" alt="Abdulrhman, front-end developer" width="44" height="44"> Front-End Developer for service businesses</p>
+        <h1>I build fast landing pages that turn visitors into <span class="accent">WhatsApp enquiries</span>.</h1>
+        <p class="lead">I'm Abdulrhman, a front-end developer working with HTML, CSS, JavaScript and React. I create responsive Arabic and English websites for clinics, restaurants, training centres and local services — clear offers, fast loading and one obvious next step for your customer.</p>
+        <div class="hero-cta">
+          <a class="btn" href="https://wa.me/201023604423?text=Hi%20Abdulrhman%2C%20I%27d%20like%20to%20start%20a%20project." target="_blank" rel="noopener">Start your project</a>
+          <a class="btn btn-ghost" href="#projects">View my work</a>
         </div>
-    </section>
+        <p class="trust-line">Mobile-first · Arabic RTL support · Fast delivery</p>
+      </div>
+      <div class="hero-visual reveal">
+        <a class="hero-shot" href="https://abdulrhman-shaban.github.io/clinic-plus-booking-dashboard/" target="_blank" rel="noopener" aria-label="Open the Clinic Plus live demo">
+          <img src="images/clinic-plus.png" alt="Clinic Plus — Arabic RTL clinic booking dashboard built with React" width="1440" height="1000" loading="eager">
+          <span class="hero-shot-tag">Featured · Clinic Plus (React)</span>
+        </a>
+      </div>
+    </div>
+  </section>
 
-    <section class="contact" id="contact">
-        <div class="top_section">
-            <h2>Contact<span>Me</span></h2>
+  <!-- Services -->
+  <section class="section" id="services">
+    <div class="container">
+      <p class="eyebrow reveal">Services</p>
+      <h2 class="reveal">Websites built to bring you customers</h2>
+      <div class="cards-grid">
+        <article class="card reveal">
+          <div class="card-icon" aria-hidden="true">◎</div>
+          <h3>Landing Pages That Convert</h3>
+          <p>A focused one-page website for one service or campaign, with a clear offer, trust-building sections and direct call or WhatsApp buttons.</p>
+        </article>
+        <article class="card reveal">
+          <div class="card-icon" aria-hidden="true">▦</div>
+          <h3>Business Websites</h3>
+          <p>A clean, responsive website that explains who you are, what you offer and how customers can reach you — built to look professional on every screen.</p>
+        </article>
+        <article class="card reveal">
+          <div class="card-icon" aria-hidden="true">✎</div>
+          <h3>Figma to Website</h3>
+          <p>I turn Figma, Adobe XD or PSD designs into responsive, semantic and maintainable front-end code.</p>
+        </article>
+        <article class="card reveal">
+          <div class="card-icon" aria-hidden="true">⚙</div>
+          <h3>Interactive Web Apps</h3>
+          <p>Calculators, quizzes, search tools, filters and booking interfaces built with JavaScript or React and connected to real data where needed.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section class="section section-alt" id="projects">
+    <div class="container">
+      <p class="eyebrow reveal">Projects</p>
+      <h2 class="reveal">Selected work</h2>
+
+      <article class="project project-featured reveal">
+        <a class="project-media" href="https://abdulrhman-shaban.github.io/clinic-plus-booking-dashboard/" target="_blank" rel="noopener">
+          <img src="images/clinic-plus.png" alt="Clinic Plus dashboard showing today's appointments, doctor workload and revenue chart" width="1440" height="1000" loading="lazy">
+        </a>
+        <div class="project-body">
+          <p class="project-cat">React Dashboard · Featured</p>
+          <h3>Clinic Plus — Clinic Booking Dashboard</h3>
+          <p>An Arabic RTL clinic appointment dashboard with booking management, search and filters, double-booking prevention, WhatsApp reminders, revenue stats and CSV export. Built as a real product a clinic can use every day — not a tutorial exercise.</p>
+          <p class="tech">React · Vite · JavaScript · CSS</p>
+          <div class="project-links">
+            <a class="btn btn-small" href="https://abdulrhman-shaban.github.io/clinic-plus-booking-dashboard/" target="_blank" rel="noopener">Live Demo</a>
+            <a class="btn btn-small btn-ghost" href="https://github.com/abdulrhman-shaban/clinic-plus-booking-dashboard" target="_blank" rel="noopener">GitHub</a>
+          </div>
         </div>
+      </article>
 
-        <div class="container">
-            <div class="soial_contact">
-                <h2>Follow Me</h2>
-                <div class="links">
-                    <a href="mailto:https://myaccount.google.com/?utm_source=chrome-profile-chooser"><i class="fa-solid fa-envelope"></i>abdelrhmanshaban246@gmail.com</a>
-                    <a href="tel:+201023604423" ><i class="fa-solid fa-phone"></i>01023604423</a>
-                    <a href="https://www.facebook.com/abdelrhman.el.meniar?locale=ar_AR" target="_blank"><i class="fa-brands fa-facebook-f"></i>Facebook</a>
-                    <a href="" target="_blank"><i class="fa-brands fa-x-twitter"></i>X</a>
-                    <a href="https://www.instagram.com/abdelrhmanelmeniar/" target="_blank"><i class="fa-brands fa-instagram"></i>Instagram</a>
-                    <a href="https://www.linkedin.com/in/abdulrhman-elmeniar-407229323/" target="_blank"><i class="fa-brands fa-linkedin-in"></i>Linkedin</a>
-                </div>
+      <div class="projects-grid">
+        <article class="project reveal">
+          <a class="project-media" href="https://resonant-caramel-accda5.netlify.app/" target="_blank" rel="noopener">
+            <img src="https://abdulrhman-shaban.github.io/portfolio-abdulrhman/images/project1.jpg" alt="Quiz Time interactive quiz interface" loading="lazy">
+          </a>
+          <div class="project-body">
+            <p class="project-cat">Interactive Web App</p>
+            <h3>Quiz Time</h3>
+            <p>An interactive quiz experience with five questions, instant feedback and score tracking — state handling, user flow and a friendly mobile interface.</p>
+            <p class="tech">HTML · CSS · JavaScript</p>
+            <div class="project-links">
+              <a class="btn btn-small" href="https://resonant-caramel-accda5.netlify.app/" target="_blank" rel="noopener">Live Demo</a>
             </div>
+          </div>
+        </article>
 
-            <form action="https://formspree.io/f/xbdvapkg" method="POST" enctype="application/x-www-form-urlencoded">
-                <div class="inpts_form">
-                    <input type="text" placeholder="Full Name">
-                    <input type="text" placeholder="Email">
-                    <input type="text" placeholder="Mobile Number">
-                    <input type="text" placeholder="Subject">
-                    <textarea name="Message" id="" rows="10" placeholder="Your Massge Here..."></textarea>
-                </div>
-                <button class="btn">send Message</button>
-            </form>
+        <article class="project reveal">
+          <a class="project-media" href="https://abdulrhman-shaban.github.io/Currency-Converter/" target="_blank" rel="noopener">
+            <img src="https://abdulrhman-shaban.github.io/portfolio-abdulrhman/images/project3.jpg" alt="Currency Converter app interface" loading="lazy">
+          </a>
+          <div class="project-body">
+            <p class="project-cat">API-Powered Tool</p>
+            <h3>Currency Converter</h3>
+            <p>A lightweight currency converter that uses live exchange-rate data to convert amounts between currencies through a clean, responsive interface.</p>
+            <p class="tech">HTML · CSS · JavaScript · Exchange-rate API</p>
+            <div class="project-links">
+              <a class="btn btn-small" href="https://abdulrhman-shaban.github.io/Currency-Converter/" target="_blank" rel="noopener">Live Demo</a>
+              <a class="btn btn-small btn-ghost" href="https://github.com/abdulrhman-shaban/Currency-Converter" target="_blank" rel="noopener">GitHub</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project reveal">
+          <a class="project-media" href="https://abdulrhman-shaban.github.io/Recipe-finder/" target="_blank" rel="noopener">
+            <img src="https://abdulrhman-shaban.github.io/portfolio-abdulrhman/images/project4.jpg" alt="Recipe Finder search app interface" loading="lazy">
+          </a>
+          <div class="project-body">
+            <p class="project-cat">Search Experience</p>
+            <h3>Recipe Finder</h3>
+            <p>A recipe search app that helps users discover meals from around the world, with ingredients, instructions and video guidance pulled from TheMealDB.</p>
+            <p class="tech">HTML · CSS · JavaScript · TheMealDB API</p>
+            <div class="project-links">
+              <a class="btn btn-small" href="https://abdulrhman-shaban.github.io/Recipe-finder/" target="_blank" rel="noopener">Live Demo</a>
+              <a class="btn btn-small btn-ghost" href="https://github.com/abdulrhman-shaban/Recipe-finder" target="_blank" rel="noopener">GitHub</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="section" id="about">
+    <div class="container about-grid">
+      <div class="reveal">
+        <p class="eyebrow">About</p>
+        <h2>A front-end developer focused on useful, customer-ready websites.</h2>
+        <!-- Portrait: to swap in a newer photo, save it as images/profile.png and change the src below to images/profile.png -->
+        <figure class="portrait">
+          <img src="images/profile.jpg" alt="Portrait of Abdulrhman" loading="lazy">
+          <figcaption>Abdulrhman — Front-End Developer</figcaption>
+        </figure>
+      </div>
+      <div class="reveal">
+        <p>I'm Abdulrhman, a front-end developer who builds responsive and interactive web experiences with HTML, CSS, JavaScript and React.</p>
+        <p>I care about the details customers actually notice: a page that loads quickly, reads clearly on mobile, presents the offer without confusion and makes it easy to call, book or send a WhatsApp message.</p>
+        <p>Right now, I'm also learning back-end development so I can build more complete products over time — from landing pages today to booking systems and dashboards next.</p>
+        <ul class="skills" aria-label="Skills">
+          <li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>React</li>
+          <li>Responsive Design</li><li>Bootstrap</li><li>API Integration</li><li>Git &amp; GitHub</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Process -->
+  <section class="section section-alt" id="process">
+    <div class="container">
+      <p class="eyebrow reveal">Process</p>
+      <h2 class="reveal">How we work together</h2>
+      <ol class="process-grid">
+        <li class="card reveal"><span class="step-num">1</span><h3>Understand the goal</h3><p>We define the service, audience and the action the page should produce.</p></li>
+        <li class="card reveal"><span class="step-num">2</span><h3>Build the page</h3><p>I design and develop a responsive page around that goal.</p></li>
+        <li class="card reveal"><span class="step-num">3</span><h3>Review together</h3><p>You check the content and layout, and we refine the details.</p></li>
+        <li class="card reveal"><span class="step-num">4</span><h3>Launch</h3><p>The site goes live, with the contact route tested on mobile and desktop.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- Packages -->
+  <section class="section" id="packages">
+    <div class="container">
+      <p class="eyebrow reveal">Packages</p>
+      <h2 class="reveal">Simple starting packages</h2>
+      <div class="packages-grid">
+        <article class="package reveal">
+          <h3>Landing Page</h3>
+          <p class="price">from <strong>EGP 2,500</strong></p>
+          <ul>
+            <li>One focused page, mobile-first design</li>
+            <li>Call and WhatsApp buttons</li>
+            <li>Basic SEO</li>
+            <li>Contact form or WhatsApp form</li>
+            <li>Two revision rounds</li>
+            <li>Delivery in 3–5 working days</li>
+          </ul>
+          <p class="package-note">Domain and hosting are not included.</p>
+          <a class="btn" href="https://wa.me/201023604423?text=Hi%20Abdulrhman%2C%20I%27m%20interested%20in%20the%20Landing%20Page%20package." target="_blank" rel="noopener">Ask about this package</a>
+        </article>
+        <article class="package package-highlight reveal">
+          <p class="package-tag">Most popular</p>
+          <h3>Business Website</h3>
+          <p class="price">from <strong>EGP 5,000</strong></p>
+          <ul>
+            <li>Up to five pages</li>
+            <li>Services and about sections</li>
+            <li>Contact page</li>
+            <li>Maps and social links</li>
+            <li>Basic SEO</li>
+            <li>Two revision rounds</li>
+          </ul>
+          <p class="package-note">Domain and hosting are not included.</p>
+          <a class="btn" href="https://wa.me/201023604423?text=Hi%20Abdulrhman%2C%20I%27m%20interested%20in%20the%20Business%20Website%20package." target="_blank" rel="noopener">Ask about this package</a>
+        </article>
+        <article class="package reveal">
+          <h3>Custom Front-End Work</h3>
+          <p class="price"><strong>Quoted by scope</strong></p>
+          <ul>
+            <li>Figma-to-code</li>
+            <li>Interactive tools and calculators</li>
+            <li>React interfaces and dashboards</li>
+            <li>Redesigns and fixes for existing websites</li>
+          </ul>
+          <p class="package-note">Tell me what you need and I'll quote it clearly.</p>
+          <a class="btn btn-ghost" href="https://wa.me/201023604423?text=Hi%20Abdulrhman%2C%20I%20have%20a%20custom%20front-end%20project." target="_blank" rel="noopener">Describe your project</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Arabic section -->
+  <section class="section section-alt arabic" id="arabic" dir="rtl" lang="ar">
+    <div class="container">
+      <p class="eyebrow reveal">بالعربي</p>
+      <h2 class="reveal">أبني صفحات هبوط سريعة تحوّل الزوار إلى رسائل واتساب وحجوزات.</h2>
+      <p class="lead reveal">أنا عبد الرحمن، مطوّر واجهات أمامية أعمل بـ HTML وCSS وJavaScript وReact. أبني مواقع عربية وإنجليزية متجاوبة للعيادات والمطاعم ومراكز التدريب والأنشطة الخدمية، بعرض واضح وتحميل سريع وخطوة تواصل سهلة على الموبايل.</p>
+      <div class="cards-grid">
+        <article class="card reveal"><h3>صفحات هبوط</h3><p>صفحة واحدة لخدمة أو حملة، مع أزرار اتصال وواتساب واضحة.</p></article>
+        <article class="card reveal"><h3>مواقع تعريفية</h3><p>مواقع للأنشطة والشركات الصغيرة تعرض خدماتك وتسهّل وصول العميل إليك.</p></article>
+        <article class="card reveal"><h3>من Figma إلى كود</h3><p>تحويل تصميمات Figma إلى كود متجاوب ونظيف.</p></article>
+        <article class="card reveal"><h3>أدوات تفاعلية</h3><p>حاسبات وبحث وفلاتر ولوحات حجوزات بـ JavaScript وReact.</p></article>
+      </div>
+      <p class="reveal arabic-cta-text">عندك خدمة عايز تسوّقها أو موقع محتاج تطوير؟ ابعت لي تفاصيل نشاطك، وهرد عليك بأبسط هيكل صفحة مناسب لهدفك، مع مدة تنفيذ وسعر واضح قبل ما نبدأ.</p>
+      <a class="btn reveal" href="https://wa.me/201023604423?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%20%D8%B9%D8%A8%D8%AF%20%D8%A7%D9%84%D8%B1%D8%AD%D9%85%D9%86%D8%8C%20%D8%B9%D9%86%D8%AF%D9%8A%20%D9%86%D8%B4%D8%A7%D8%B7%20%D9%88%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%B5%D9%81%D8%AD%D8%A9%20%D9%87%D8%A8%D9%88%D8%B7." target="_blank" rel="noopener">كلمني على واتساب</a>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="section contact" id="contact">
+    <div class="container contact-grid">
+      <div class="reveal">
+        <p class="eyebrow">Contact</p>
+        <h2>Have a service to promote or a website that needs fixing?</h2>
+        <p class="lead">Tell me what you offer and what action you want visitors to take. I'll reply with the simplest page structure for your goal, an estimated timeline and a clear price before we start.</p>
+        <div class="contact-actions">
+          <a class="btn" href="https://wa.me/201023604423?text=Hi%20Abdulrhman%2C%20I%27d%20like%20a%20website%20for%20my%20business." target="_blank" rel="noopener">Message me on WhatsApp</a>
+          <button class="btn btn-ghost" id="copyEmail" type="button" data-email="abdelrhmanshaban246@gmail.com">Copy my email</button>
         </div>
-    </section>
-    <script src="main.js"></script>
-    
+        <p class="copy-status" id="copyStatus" role="status" aria-live="polite"></p>
+      </div>
+      <form class="contact-form reveal" id="waForm">
+        <h3>Quick enquiry</h3>
+        <label for="bizType">What type of business?</label>
+        <select id="bizType" name="bizType">
+          <option>Clinic / medical service</option>
+          <option>Restaurant / café</option>
+          <option>Training centre</option>
+          <option>Local service</option>
+          <option>Other</option>
+        </select>
+        <label for="needType">What do you need?</label>
+        <select id="needType" name="needType">
+          <option>Landing page</option>
+          <option>Business website</option>
+          <option>Fix / redesign my current site</option>
+          <option>Custom front-end work</option>
+        </select>
+        <label for="details">Anything else? (optional)</label>
+        <textarea id="details" name="details" rows="3" placeholder="e.g. Dental clinic in Mansoura, bookings via WhatsApp"></textarea>
+        <button class="btn" type="submit">Send via WhatsApp</button>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-wrap">
+    <p>© <span id="year">2026</span> Abdulrhman — Front-End Developer</p>
+    <nav aria-label="Footer">
+      <a href="https://github.com/abdulrhman-shaban" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://wa.me/201023604423" target="_blank" rel="noopener">WhatsApp</a>
+      <a href="#top">Back to top</a>
+    </nav>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/201023604423?text=Hi%20Abdulrhman%2C%20I%27d%20like%20to%20start%20a%20project." target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  <svg viewBox="0 0 32 32" width="26" height="26" aria-hidden="true" focusable="false"><path fill="currentColor" d="M16 3C9.4 3 4 8.3 4 14.9c0 2.4.7 4.7 2 6.7L4 29l7.6-2c1.4.7 2.9 1.1 4.4 1.1 6.6 0 12-5.3 12-11.9S22.6 3 16 3zm0 21.6c-1.5 0-2.9-.4-4.2-1.1l-.3-.2-3.1.8.8-3-.2-.3c-.8-1.3-1.2-2.8-1.2-4.3C7.8 11.4 11.5 7.8 16 7.8s8.2 3.6 8.2 8.1-3.7 8.7-8.2 8.7zm4.5-6.3c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1-.2.3-.7.8-.8 1-.2.2-.3.2-.6.1-.2-.1-1-.4-2-1.2-.7-.7-1.2-1.5-1.4-1.7-.1-.3 0-.4.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1.1 2.7c.1.2 1.9 2.9 4.6 4 .6.3 1.1.4 1.5.6.6.2 1.2.2 1.6.1.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.2-.4-.3z"/></svg>
+</a>
+
+<script src="main.js"></script>
 </body>
 </html>

@@ -1,20 +1,20 @@
-# portfolio-abdulrhman
+# Abdulrhman — Portfolio
 
-A clean and responsive web project built to [showcase modern design / generate colors / manage tasks].
+Static portfolio website (plain HTML/CSS/JS, no build step) for Abdulrhman, front-end developer.
 
-## 🚀 Live Demo
-[Click here to view the project](https://abdelrhmanshaban246-dev.github.io/portfolio-abdulrhman/)
+**Positioning:** fast landing pages that turn visitors into WhatsApp enquiries, for clinics, restaurants, training centres and local services.
 
-## 🛠 Technologies
-- HTML5
-- CSS3
-- JavaScript
+## Run locally
+Open `index.html` in a browser, or serve the folder:
+`python3 -m http.server 8000` then visit http://localhost:8000
 
-## ✨ Key Features
-- Fully responsive design (looks great on mobile and desktop).
-- Clean and modern user interface.
-- Easy to use and fast loading.
+## Structure
+- `index.html` — all sections: hero, services, projects (Clinic Plus first), about, process, packages, Arabic RTL section, contact
+- `style.css` — dark, mobile-first responsive design
+- `main.js` — mobile nav, reveal animations, copy-email, WhatsApp enquiry form
+- `images/clinic-plus.png` — Clinic Plus dashboard screenshot
 
-## 🤝 Let's Connect
-I am a web developer currently open to new projects. Feel free to reach out!
-- [LinkedIn Profile](https://www.linkedin.com/in/abdulrhman-elmeniar-407229323/)
+## Notes
+- Older project images (Quiz Time, Currency Converter, Recipe Finder) and the portrait photo are referenced by absolute URL from the current GitHub Pages site, so keep the existing `images/` folder in the repo when replacing files.
+- To swap in a newer portrait: save it as `images/profile.png` and change the two portrait `src` values in `index.html` to `images/profile.png`.
+- WhatsApp contact: wa.me/201023604423 with prefilled messages.
