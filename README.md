@@ -1,5 +1,7 @@
 # Abdulrhman — Portfolio
 
+**Live site:** https://abdulrhman-shaban.github.io/portfolio-abdulrhman/
+
 Static portfolio website (plain HTML/CSS/JS, no build step) for Abdulrhman, front-end developer.
 
 **Positioning:** fast landing pages that turn visitors into WhatsApp enquiries, for clinics, restaurants, training centres and local services.
