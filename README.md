@@ -16,5 +16,6 @@ Open `index.html` in a browser, or serve the folder:
 
 ## Notes
 - Older project images (Quiz Time, Currency Converter, Recipe Finder) and the portrait photo are referenced by absolute URL from the current GitHub Pages site, so keep the existing `images/` folder in the repo when replacing files.
-- To swap in a newer portrait: save it as `images/profile.png` and change the two portrait `src` values in `index.html` to `images/profile.png`.
+- To swap in a newer portrait: save it as `images/profile.png` and change the portrait `src` value in `index.html` to `images/profile.png`.
 - WhatsApp contact: wa.me/201023604423 with prefilled messages.
+- LinkedIn: https://www.linkedin.com/in/abdulrhman-elmeniar-407229323/
