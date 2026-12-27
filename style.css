@@ -405,6 +405,13 @@ header nav .icons a:hover{
 .projects .project_box.project_box_2{
     flex-direction: row-reverse;
 }
+.projects .project_box .text .project_links{
+    display: flex;
+    gap: 20px;
+}
+.projects .project_box .text .link.link_github{
+    rotate: none;
+}
 /*end projects*/
 
 /*start contact*/
